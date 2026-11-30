@@ -48,7 +48,7 @@ View my project work samples in the [Projects portfolio repository](https://gith
 
 The portfolio includes examples of supplier onboarding, raw-material trials, waste measurement, 8D root-cause analysis, and a vacuum-system replacement business case.
 
-All portfolio examples are illustrative and use synthetic data. They contain no confidential client, employer, supplier, or employee information.
+Potfolio contain no confidential client, employer, supplier, or employee information.
 
 ## Connect With Me
 
