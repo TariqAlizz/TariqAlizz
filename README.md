@@ -44,7 +44,7 @@ I work across the full project lifecycle - from problem definition and scope dev
 
 ## Portfolio
 
-View my project work samples in the [Projects portfolio repository](https://github.com/TariqAlizz/Projects).
+View my project work samples in the [Projects portfolio repository](https://github.com/TariqAlizz/Projects-).
 
 The portfolio includes examples of supplier onboarding, raw-material trials, waste measurement, 8D root-cause analysis, and a vacuum-system replacement business case.
 
