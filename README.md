@@ -2,7 +2,7 @@
 
 ## Project Engineer | Process Improvement | Packaging | Lean Six Sigma
 
-I am a Project Engineer with experience in high-speed packaging, process engineering, manufacturing improvement, and data-driven project delivery for global organizations including Danone/Milupa, Birkenstock, and Smurfit Westrock.
+Project Engineer with experience in high-speed packaging, process engineering, manufacturing improvement, and data-driven project delivery for global organizations including Danone/Milupa, Birkenstock, and Smurfit Westrock.
 
 I work across the full project lifecycle - from problem definition and scope development to implementation, performance tracking, and handover.
 
