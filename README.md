@@ -1,4 +1,4 @@
-# Hi, I'm Tariq Ali 👋
+# Hi, I'm Tariq Ali 😊
 
 ## Project Engineer | Process Improvement | Packaging | Lean Six Sigma
 
